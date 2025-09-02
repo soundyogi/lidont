@@ -1,6 +1,22 @@
 # Lidont
 Incentivise withdrawing stETH from Lido with Lidont reward tokens.
 
+## Prerequisites
+
+### Install Foundry
+Foundry is required for testing and development:
+
+```bash
+curl -L https://foundry.paradigm.xyz | bash
+source ~/.bashrc  # or restart your terminal
+foundryup
+```
+
+### Install Ape Framework
+```bash
+pip install eth-ape ape-vyper ape-solidity ape-foundry ape-etherscan
+```
+
 # Withdrawler Contract functionality
 
 The withdrawler receives stETH deposits and sends the ETH withdrawn from Lido to the selected output pipe.

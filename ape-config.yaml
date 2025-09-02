@@ -1,5 +1,6 @@
 plugins:
   - name: vyper
+  - name: solidity
   - name: foundry
   - name: etherscan
 ethereum:
@@ -8,3 +9,7 @@ ethereum:
     default_provider: foundry
 foundry:
   host: auto
+solidity:
+  version: 0.8.20
+etherscan:
+  api_key: 5TI6IIS6RHV68DPMVJI7H8DG16WSUUV8HG
